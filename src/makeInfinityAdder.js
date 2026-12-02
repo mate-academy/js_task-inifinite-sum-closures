@@ -7,7 +7,7 @@ function makeInfinityAdder() {
   let sum = 0;
   let final = 0;
 
-  function add(n) {
+  function makeAdder(n) {
     if (typeof n !== 'undefined') {
       sum += n;
     } else {
@@ -17,10 +17,10 @@ function makeInfinityAdder() {
       return final;
     }
 
-    return add;
+    return makeAdder;
   }
 
-  return add;
+  return makeAdder;
 }
 
 module.exports = makeInfinityAdder;
