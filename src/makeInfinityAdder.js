@@ -3,11 +3,11 @@
 /***
  * @return {function}
  */
-function makeInfinityAdder() {
+function makeAdder() {
   let sum = 0;
   let final = 0;
 
-  function makeAdder(n) {
+  function add(n) {
     if (typeof n !== 'undefined') {
       sum += n;
     } else {
@@ -17,10 +17,10 @@ function makeInfinityAdder() {
       return final;
     }
 
-    return makeAdder;
+    return add;
   }
 
-  return makeAdder;
+  return add;
 }
 
-module.exports = makeInfinityAdder;
+module.exports = makeAdder;
