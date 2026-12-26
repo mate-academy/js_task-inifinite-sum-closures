@@ -4,7 +4,20 @@
  * @return {function}
  */
 function makeInfinityAdder() {
-  // write code here
+  let total = 0;
+
+  return function sum(number) {
+    if (number === undefined) {
+      const result = total;
+
+      total = 0;
+
+      return result;
+    }
+    total = total + number;
+
+    return sum;
+  };
 }
 
 module.exports = makeInfinityAdder;
