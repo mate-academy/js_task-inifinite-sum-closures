@@ -1,10 +1,16 @@
 'use strict';
 
-/***
- * @return {function}
+/**
+ * @returns {Function}
  */
 function makeInfinityAdder() {
-  // write code here
+  let total = 0;
+
+  return function infinityAdder(number = 0) {
+    total += number;
+
+    return total;
+  };
 }
 
 module.exports = makeInfinityAdder;
